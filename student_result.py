@@ -23,12 +23,14 @@ else:
     print("====================================")
 
     if average >= 90:
-        print("A")
+        grade="A"
     elif average >=70:
-        print("B")
+        garde="B"
     elif average >=60:
-        print("C")
+        grade="C"
     elif average >=35:
-        print("D")
+        grade="D"
     else:
-        print("F")
+        grade="F"
+
+        print("Grade:",grade)
